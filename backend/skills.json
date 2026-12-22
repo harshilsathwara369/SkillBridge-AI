@@ -1,0 +1,700 @@
+{
+ "skills": [
+  {
+   "name": "Python",
+   "category": "Programming Languages",
+   "aliases": [
+    "Python3"
+   ]
+  },
+  {
+   "name": "Java",
+   "category": "Programming Languages",
+   "aliases": [
+    "Core Java"
+   ]
+  },
+  {
+   "name": "JavaScript",
+   "category": "Programming Languages",
+   "aliases": [
+    "JS",
+    "ES6",
+    "ECMAScript"
+   ]
+  },
+  {
+   "name": "TypeScript",
+   "category": "Programming Languages",
+   "aliases": [
+    "=TS"
+   ]
+  },
+  {
+   "name": "C",
+   "category": "Programming Languages",
+   "aliases": [
+    "=C",
+    "C language",
+    "C programming"
+   ]
+  },
+  {
+   "name": "C++",
+   "category": "Programming Languages",
+   "aliases": [
+    "cpp"
+   ]
+  },
+  {
+   "name": "C#",
+   "category": "Programming Languages",
+   "aliases": [
+    "csharp",
+    "c sharp"
+   ]
+  },
+  {
+   "name": "PHP",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "Go",
+   "category": "Programming Languages",
+   "aliases": [
+    "Golang"
+   ]
+  },
+  {
+   "name": "Rust",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "Kotlin",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "Swift",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "R",
+   "category": "Programming Languages",
+   "aliases": [
+    "=R",
+    "R programming"
+   ]
+  },
+  {
+   "name": "Dart",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "Ruby",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "Scala",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "MATLAB",
+   "category": "Programming Languages",
+   "aliases": []
+  },
+  {
+   "name": "Bash",
+   "category": "Programming Languages",
+   "aliases": [
+    "Shell scripting",
+    "Shell script"
+   ]
+  },
+  {
+   "name": "HTML",
+   "category": "Frontend",
+   "aliases": [
+    "HTML5"
+   ]
+  },
+  {
+   "name": "CSS",
+   "category": "Frontend",
+   "aliases": [
+    "CSS3"
+   ]
+  },
+  {
+   "name": "React",
+   "category": "Frontend",
+   "aliases": [
+    "React.js",
+    "ReactJS"
+   ]
+  },
+  {
+   "name": "Angular",
+   "category": "Frontend",
+   "aliases": [
+    "AngularJS"
+   ]
+  },
+  {
+   "name": "Vue.js",
+   "category": "Frontend",
+   "aliases": [
+    "Vue",
+    "VueJS"
+   ]
+  },
+  {
+   "name": "Next.js",
+   "category": "Frontend",
+   "aliases": [
+    "NextJS"
+   ]
+  },
+  {
+   "name": "Tailwind CSS",
+   "category": "Frontend",
+   "aliases": [
+    "Tailwind"
+   ]
+  },
+  {
+   "name": "Bootstrap",
+   "category": "Frontend",
+   "aliases": []
+  },
+  {
+   "name": "Redux",
+   "category": "Frontend",
+   "aliases": [
+    "Redux Toolkit"
+   ]
+  },
+  {
+   "name": "jQuery",
+   "category": "Frontend",
+   "aliases": []
+  },
+  {
+   "name": "Responsive Design",
+   "category": "Frontend",
+   "aliases": [
+    "Responsive web design",
+    "Mobile first"
+   ]
+  },
+  {
+   "name": "Node.js",
+   "category": "Backend",
+   "aliases": [
+    "NodeJS",
+    "Node JS",
+    "Node"
+   ]
+  },
+  {
+   "name": "Express.js",
+   "category": "Backend",
+   "aliases": [
+    "Express",
+    "ExpressJS"
+   ]
+  },
+  {
+   "name": "FastAPI",
+   "category": "Backend",
+   "aliases": []
+  },
+  {
+   "name": "Django",
+   "category": "Backend",
+   "aliases": []
+  },
+  {
+   "name": "Flask",
+   "category": "Backend",
+   "aliases": []
+  },
+  {
+   "name": "Spring Boot",
+   "category": "Backend",
+   "aliases": [
+    "SpringBoot",
+    "Spring Framework"
+   ]
+  },
+  {
+   "name": "Laravel",
+   "category": "Backend",
+   "aliases": []
+  },
+  {
+   "name": "ASP.NET",
+   "category": "Backend",
+   "aliases": [
+    ".NET",
+    "dotnet",
+    ".NET Core"
+   ]
+  },
+  {
+   "name": "REST API",
+   "category": "Backend",
+   "aliases": [
+    "REST APIs",
+    "RESTful",
+    "RESTful API",
+    "RESTful APIs",
+    "REST"
+   ]
+  },
+  {
+   "name": "GraphQL",
+   "category": "Backend",
+   "aliases": []
+  },
+  {
+   "name": "Microservices",
+   "category": "Backend",
+   "aliases": [
+    "Microservice"
+   ]
+  },
+  {
+   "name": "Authentication",
+   "category": "Backend",
+   "aliases": [
+    "JWT",
+    "OAuth",
+    "OAuth2"
+   ]
+  },
+  {
+   "name": "SQL",
+   "category": "Databases",
+   "aliases": [
+    "T-SQL",
+    "PL/SQL"
+   ]
+  },
+  {
+   "name": "MySQL",
+   "category": "Databases",
+   "aliases": []
+  },
+  {
+   "name": "PostgreSQL",
+   "category": "Databases",
+   "aliases": [
+    "Postgres",
+    "Postgres SQL"
+   ]
+  },
+  {
+   "name": "MongoDB",
+   "category": "Databases",
+   "aliases": [
+    "Mongo"
+   ]
+  },
+  {
+   "name": "SQLite",
+   "category": "Databases",
+   "aliases": []
+  },
+  {
+   "name": "Redis",
+   "category": "Databases",
+   "aliases": []
+  },
+  {
+   "name": "Firebase",
+   "category": "Databases",
+   "aliases": []
+  },
+  {
+   "name": "Supabase",
+   "category": "Databases",
+   "aliases": []
+  },
+  {
+   "name": "Oracle",
+   "category": "Databases",
+   "aliases": [
+    "Oracle DB"
+   ]
+  },
+  {
+   "name": "NoSQL",
+   "category": "Databases",
+   "aliases": []
+  },
+  {
+   "name": "DBMS",
+   "category": "Databases",
+   "aliases": [
+    "Database management",
+    "Database management system"
+   ]
+  },
+  {
+   "name": "Git",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "GitHub",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "GitLab",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "Docker",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "Kubernetes",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "K8s"
+   ]
+  },
+  {
+   "name": "AWS",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "name": "Azure",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "Microsoft Azure"
+   ]
+  },
+  {
+   "name": "GCP",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "Google Cloud",
+    "Google Cloud Platform"
+   ]
+  },
+  {
+   "name": "CI/CD",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "CI CD",
+    "Continuous integration",
+    "Continuous deployment"
+   ]
+  },
+  {
+   "name": "Linux",
+   "category": "DevOps & Cloud",
+   "aliases": [
+    "Ubuntu"
+   ]
+  },
+  {
+   "name": "Jenkins",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "Terraform",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "Nginx",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "GitHub Actions",
+   "category": "DevOps & Cloud",
+   "aliases": []
+  },
+  {
+   "name": "Machine Learning",
+   "category": "Data & AI",
+   "aliases": [
+    "=ML"
+   ]
+  },
+  {
+   "name": "Deep Learning",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Artificial Intelligence",
+   "category": "Data & AI",
+   "aliases": [
+    "=AI"
+   ]
+  },
+  {
+   "name": "NLP",
+   "category": "Data & AI",
+   "aliases": [
+    "Natural Language Processing"
+   ]
+  },
+  {
+   "name": "Computer Vision",
+   "category": "Data & AI",
+   "aliases": [
+    "OpenCV"
+   ]
+  },
+  {
+   "name": "TensorFlow",
+   "category": "Data & AI",
+   "aliases": [
+    "Keras"
+   ]
+  },
+  {
+   "name": "PyTorch",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Scikit-learn",
+   "category": "Data & AI",
+   "aliases": [
+    "sklearn",
+    "scikit learn"
+   ]
+  },
+  {
+   "name": "Pandas",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "NumPy",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Data Analysis",
+   "category": "Data & AI",
+   "aliases": [
+    "Data Analytics"
+   ]
+  },
+  {
+   "name": "Data Visualization",
+   "category": "Data & AI",
+   "aliases": [
+    "Data Visualisation"
+   ]
+  },
+  {
+   "name": "Power BI",
+   "category": "Data & AI",
+   "aliases": [
+    "PowerBI"
+   ]
+  },
+  {
+   "name": "Tableau",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Excel",
+   "category": "Data & AI",
+   "aliases": [
+    "Microsoft Excel",
+    "MS Excel",
+    "Advanced Excel"
+   ]
+  },
+  {
+   "name": "Statistics",
+   "category": "Data & AI",
+   "aliases": [
+    "Statistical analysis"
+   ]
+  },
+  {
+   "name": "Generative AI",
+   "category": "Data & AI",
+   "aliases": [
+    "GenAI",
+    "LLM",
+    "LLMs",
+    "Large Language Models"
+   ]
+  },
+  {
+   "name": "LangChain",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Prompt Engineering",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Matplotlib",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Jupyter",
+   "category": "Data & AI",
+   "aliases": [
+    "Jupyter Notebook"
+   ]
+  },
+  {
+   "name": "ETL",
+   "category": "Data & AI",
+   "aliases": []
+  },
+  {
+   "name": "Apache Spark",
+   "category": "Data & AI",
+   "aliases": [
+    "PySpark",
+    "Spark"
+   ]
+  },
+  {
+   "name": "Data Structures",
+   "category": "Core CS",
+   "aliases": [
+    "Data Structure",
+    "=DS",
+    "=DSA"
+   ]
+  },
+  {
+   "name": "Algorithms",
+   "category": "Core CS",
+   "aliases": [
+    "Algorithm",
+    "=DSA"
+   ]
+  },
+  {
+   "name": "OOP",
+   "category": "Core CS",
+   "aliases": [
+    "OOPs",
+    "OOPS",
+    "Object Oriented Programming",
+    "Object-Oriented Programming",
+    "Object Oriented"
+   ]
+  },
+  {
+   "name": "Operating Systems",
+   "category": "Core CS",
+   "aliases": [
+    "Operating System"
+   ]
+  },
+  {
+   "name": "Computer Networks",
+   "category": "Core CS",
+   "aliases": [
+    "Networking",
+    "Computer Networking"
+   ]
+  },
+  {
+   "name": "System Design",
+   "category": "Core CS",
+   "aliases": [
+    "Low level design",
+    "High level design"
+   ]
+  },
+  {
+   "name": "Design Patterns",
+   "category": "Core CS",
+   "aliases": []
+  },
+  {
+   "name": "Agile",
+   "category": "Practices & Testing",
+   "aliases": [
+    "Scrum",
+    "Kanban"
+   ]
+  },
+  {
+   "name": "Testing",
+   "category": "Practices & Testing",
+   "aliases": [
+    "Unit Testing",
+    "Jest",
+    "PyTest",
+    "JUnit",
+    "Selenium",
+    "Test Automation"
+   ]
+  },
+  {
+   "name": "Postman",
+   "category": "Practices & Testing",
+   "aliases": [
+    "Swagger"
+   ]
+  },
+  {
+   "name": "Version Control",
+   "category": "Practices & Testing",
+   "aliases": []
+  },
+  {
+   "name": "Android",
+   "category": "Mobile",
+   "aliases": [
+    "Android Studio",
+    "Android Development"
+   ]
+  },
+  {
+   "name": "Flutter",
+   "category": "Mobile",
+   "aliases": []
+  },
+  {
+   "name": "React Native",
+   "category": "Mobile",
+   "aliases": []
+  },
+  {
+   "name": "iOS",
+   "category": "Mobile",
+   "aliases": [
+    "=iOS",
+    "iOS Development"
+   ]
+  }
+ ]
+}
